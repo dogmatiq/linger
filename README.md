@@ -1,12 +1,15 @@
 <div align="center">
 
-# Linger
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dogmatiq.io/res/img/dynamic/repo/linger/banner/dark.svg">
+  <img alt="Dogmatiq linger" src="https://dogmatiq.io/res/img/dynamic/repo/linger/banner/light.svg" height="44">
+</picture>
 
 Timeout and retry utilities for Go.
 
-[![Documentation](https://img.shields.io/badge/go.dev-documentation-007d9c?&style=for-the-badge)](https://pkg.go.dev/github.com/dogmatiq/linger)
-[![Latest Version](https://img.shields.io/github/tag/dogmatiq/linger.svg?&style=for-the-badge&label=semver)](https://github.com/dogmatiq/linger/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/dogmatiq/linger/ci.yml?style=for-the-badge&branch=main)](https://github.com/dogmatiq/linger/actions/workflows/ci.yml)
-[![Code Coverage](https://img.shields.io/codecov/c/github/dogmatiq/linger/main.svg?style=for-the-badge)](https://codecov.io/github/dogmatiq/linger)
+[![API reference](https://dogmatiq.io/res/img/dynamic/repo/linger/badge/docs.svg)](https://pkg.go.dev/github.com/dogmatiq/linger)
+[![Latest version](https://dogmatiq.io/res/img/dynamic/repo/linger/badge/semver.svg)](https://github.com/dogmatiq/linger/releases)
+[![Build status](https://dogmatiq.io/res/img/dynamic/repo/linger/badge/build.svg)](https://github.com/dogmatiq/linger/actions/workflows/ci.yml)
+[![Code coverage](https://dogmatiq.io/res/img/dynamic/repo/linger/badge/coverage.svg)](https://codecov.io/github/dogmatiq/linger)
 
 </div>
